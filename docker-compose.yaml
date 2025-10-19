@@ -3,7 +3,7 @@ services:
   config:
     container_name: dify-config
     restart: unless-stopped
-    image: s4shiki/dify-config:latest
+    image: s44shiki/dify-config:latest
     volumes:
       - type: bind
         source: /DATA/AppData/$AppID/data/nginx
